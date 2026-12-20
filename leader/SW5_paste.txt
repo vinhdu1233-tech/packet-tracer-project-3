@@ -1,0 +1,4 @@
+enable
+configure terminal
+hostname SW5
+end

@@ -1,0 +1,22 @@
+{
+  "members": [
+    {
+      "name": "Leader",
+      "role": "Leader",
+      "proposed_contribution": 40,
+      "last_digit": "7"
+    },
+    {
+      "name": "Member 2",
+      "role": "Member 2",
+      "proposed_contribution": 30,
+      "last_digit": "0"
+    },
+    {
+      "name": "Member 3",
+      "role": "Member 3",
+      "proposed_contribution": 30,
+      "last_digit": "5"
+    }
+  ]
+}

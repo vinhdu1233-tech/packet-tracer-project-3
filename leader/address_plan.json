@@ -1,0 +1,393 @@
+{
+  "xx": 12,
+  "block": "192.168.12.0/24",
+  "members": [
+    {
+      "name": "Leader",
+      "role": "Leader",
+      "proposed_contribution": 40,
+      "last_digit": "7"
+    },
+    {
+      "name": "Member 2",
+      "role": "Member 2",
+      "proposed_contribution": 30,
+      "last_digit": "0"
+    },
+    {
+      "name": "Member 3",
+      "role": "Member 3",
+      "proposed_contribution": 30,
+      "last_digit": "5"
+    }
+  ],
+  "subnets": [
+    {
+      "subnet": "Sales",
+      "hosts_needed": 100,
+      "host_bits": 7,
+      "usable_hosts": 126,
+      "prefix": "/25",
+      "mask": "255.255.255.128",
+      "network": "192.168.12.0",
+      "first_host": "192.168.12.1",
+      "last_host": "192.168.12.126",
+      "broadcast": "192.168.12.127",
+      "gateway": "192.168.12.1"
+    },
+    {
+      "subnet": "Marketing",
+      "hosts_needed": 50,
+      "host_bits": 6,
+      "usable_hosts": 62,
+      "prefix": "/26",
+      "mask": "255.255.255.192",
+      "network": "192.168.12.128",
+      "first_host": "192.168.12.129",
+      "last_host": "192.168.12.190",
+      "broadcast": "192.168.12.191",
+      "gateway": "192.168.12.129"
+    },
+    {
+      "subnet": "IT",
+      "hosts_needed": 25,
+      "host_bits": 5,
+      "usable_hosts": 30,
+      "prefix": "/27",
+      "mask": "255.255.255.224",
+      "network": "192.168.12.192",
+      "first_host": "192.168.12.193",
+      "last_host": "192.168.12.222",
+      "broadcast": "192.168.12.223",
+      "gateway": "192.168.12.193"
+    },
+    {
+      "subnet": "HR",
+      "hosts_needed": 12,
+      "host_bits": 4,
+      "usable_hosts": 14,
+      "prefix": "/28",
+      "mask": "255.255.255.240",
+      "network": "192.168.12.224",
+      "first_host": "192.168.12.225",
+      "last_host": "192.168.12.238",
+      "broadcast": "192.168.12.239",
+      "gateway": "192.168.12.225"
+    },
+    {
+      "subnet": "Server",
+      "hosts_needed": 5,
+      "host_bits": 3,
+      "usable_hosts": 6,
+      "prefix": "/29",
+      "mask": "255.255.255.248",
+      "network": "192.168.12.240",
+      "first_host": "192.168.12.241",
+      "last_host": "192.168.12.246",
+      "broadcast": "192.168.12.247",
+      "gateway": "192.168.12.241"
+    },
+    {
+      "subnet": "Link R1-R2",
+      "hosts_needed": 2,
+      "host_bits": 2,
+      "usable_hosts": 2,
+      "prefix": "/30",
+      "mask": "255.255.255.252",
+      "network": "192.168.12.248",
+      "first_host": "192.168.12.249",
+      "last_host": "192.168.12.250",
+      "broadcast": "192.168.12.251",
+      "gateway": "-"
+    },
+    {
+      "subnet": "Link R2-R3",
+      "hosts_needed": 2,
+      "host_bits": 2,
+      "usable_hosts": 2,
+      "prefix": "/30",
+      "mask": "255.255.255.252",
+      "network": "192.168.12.252",
+      "first_host": "192.168.12.253",
+      "last_host": "192.168.12.254",
+      "broadcast": "192.168.12.255",
+      "gateway": "-"
+    }
+  ],
+  "interfaces": [
+    {
+      "router": "R1",
+      "port": "FastEthernet0/0",
+      "subnet": "Sales",
+      "ip": "192.168.12.1",
+      "mask": "255.255.255.128"
+    },
+    {
+      "router": "R1",
+      "port": "FastEthernet1/0",
+      "subnet": "IT",
+      "ip": "192.168.12.193",
+      "mask": "255.255.255.224"
+    },
+    {
+      "router": "R1",
+      "port": "FastEthernet0/1",
+      "subnet": "Link R1-R2",
+      "ip": "192.168.12.249",
+      "mask": "255.255.255.252"
+    },
+    {
+      "router": "R2",
+      "port": "FastEthernet0/0",
+      "subnet": "Link R1-R2",
+      "ip": "192.168.12.250",
+      "mask": "255.255.255.252"
+    },
+    {
+      "router": "R2",
+      "port": "FastEthernet0/1",
+      "subnet": "Link R2-R3",
+      "ip": "192.168.12.253",
+      "mask": "255.255.255.252"
+    },
+    {
+      "router": "R2",
+      "port": "FastEthernet1/0",
+      "subnet": "Server",
+      "ip": "192.168.12.241",
+      "mask": "255.255.255.248"
+    },
+    {
+      "router": "R3",
+      "port": "FastEthernet0/0",
+      "subnet": "Marketing",
+      "ip": "192.168.12.129",
+      "mask": "255.255.255.192"
+    },
+    {
+      "router": "R3",
+      "port": "FastEthernet0/1",
+      "subnet": "Link R2-R3",
+      "ip": "192.168.12.254",
+      "mask": "255.255.255.252"
+    },
+    {
+      "router": "R3",
+      "port": "FastEthernet1/0",
+      "subnet": "HR",
+      "ip": "192.168.12.225",
+      "mask": "255.255.255.240"
+    }
+  ],
+  "endpoints": [
+    {
+      "device": "PC-S1",
+      "subnet": "Sales",
+      "ip": "192.168.12.10",
+      "mask": "255.255.255.128",
+      "gateway": "192.168.12.1",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "PC-S2",
+      "subnet": "Sales",
+      "ip": "192.168.12.11",
+      "mask": "255.255.255.128",
+      "gateway": "192.168.12.1",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "PC-IT1",
+      "subnet": "IT",
+      "ip": "192.168.12.202",
+      "mask": "255.255.255.224",
+      "gateway": "192.168.12.193",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "PC-M1",
+      "subnet": "Marketing",
+      "ip": "192.168.12.138",
+      "mask": "255.255.255.192",
+      "gateway": "192.168.12.129",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "PC-M2",
+      "subnet": "Marketing",
+      "ip": "192.168.12.139",
+      "mask": "255.255.255.192",
+      "gateway": "192.168.12.129",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "PC-HR1",
+      "subnet": "HR",
+      "ip": "192.168.12.234",
+      "mask": "255.255.255.240",
+      "gateway": "192.168.12.225",
+      "dns": "192.168.12.242",
+      "mode": "Temporary static"
+    },
+    {
+      "device": "DHCP-DNS",
+      "subnet": "Server",
+      "ip": "192.168.12.242",
+      "mask": "255.255.255.248",
+      "gateway": "192.168.12.241",
+      "dns": "192.168.12.242",
+      "mode": "Permanent static"
+    },
+    {
+      "device": "WEB",
+      "subnet": "Server",
+      "ip": "192.168.12.243",
+      "mask": "255.255.255.248",
+      "gateway": "192.168.12.241",
+      "dns": "192.168.12.242",
+      "mode": "Permanent static"
+    }
+  ],
+  "routes": [
+    {
+      "router": "R1",
+      "subnet": "Marketing",
+      "network": "192.168.12.128",
+      "mask": "255.255.255.192",
+      "next_hop": "192.168.12.250",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R1",
+      "subnet": "HR",
+      "network": "192.168.12.224",
+      "mask": "255.255.255.240",
+      "next_hop": "192.168.12.250",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R1",
+      "subnet": "Server",
+      "network": "192.168.12.240",
+      "mask": "255.255.255.248",
+      "next_hop": "192.168.12.250",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R1",
+      "subnet": "Link R2-R3",
+      "network": "192.168.12.252",
+      "mask": "255.255.255.252",
+      "next_hop": "192.168.12.250",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R2",
+      "subnet": "Sales",
+      "network": "192.168.12.0",
+      "mask": "255.255.255.128",
+      "next_hop": "192.168.12.249",
+      "neighbor": "R1"
+    },
+    {
+      "router": "R2",
+      "subnet": "Marketing",
+      "network": "192.168.12.128",
+      "mask": "255.255.255.192",
+      "next_hop": "192.168.12.254",
+      "neighbor": "R3"
+    },
+    {
+      "router": "R2",
+      "subnet": "IT",
+      "network": "192.168.12.192",
+      "mask": "255.255.255.224",
+      "next_hop": "192.168.12.249",
+      "neighbor": "R1"
+    },
+    {
+      "router": "R2",
+      "subnet": "HR",
+      "network": "192.168.12.224",
+      "mask": "255.255.255.240",
+      "next_hop": "192.168.12.254",
+      "neighbor": "R3"
+    },
+    {
+      "router": "R3",
+      "subnet": "Sales",
+      "network": "192.168.12.0",
+      "mask": "255.255.255.128",
+      "next_hop": "192.168.12.253",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R3",
+      "subnet": "IT",
+      "network": "192.168.12.192",
+      "mask": "255.255.255.224",
+      "next_hop": "192.168.12.253",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R3",
+      "subnet": "Server",
+      "network": "192.168.12.240",
+      "mask": "255.255.255.248",
+      "next_hop": "192.168.12.253",
+      "neighbor": "R2"
+    },
+    {
+      "router": "R3",
+      "subnet": "Link R1-R2",
+      "network": "192.168.12.248",
+      "mask": "255.255.255.252",
+      "next_hop": "192.168.12.253",
+      "neighbor": "R2"
+    }
+  ],
+  "pools": [
+    {
+      "pool": "Sales",
+      "gateway": "192.168.12.1",
+      "dns": "192.168.12.242",
+      "start": "192.168.12.2",
+      "mask": "255.255.255.128",
+      "max_users": 100,
+      "last": "192.168.12.101"
+    },
+    {
+      "pool": "Marketing",
+      "gateway": "192.168.12.129",
+      "dns": "192.168.12.242",
+      "start": "192.168.12.130",
+      "mask": "255.255.255.192",
+      "max_users": 50,
+      "last": "192.168.12.179"
+    },
+    {
+      "pool": "IT",
+      "gateway": "192.168.12.193",
+      "dns": "192.168.12.242",
+      "start": "192.168.12.194",
+      "mask": "255.255.255.224",
+      "max_users": 25,
+      "last": "192.168.12.218"
+    },
+    {
+      "pool": "HR",
+      "gateway": "192.168.12.225",
+      "dns": "192.168.12.242",
+      "start": "192.168.12.226",
+      "mask": "255.255.255.240",
+      "max_users": 12,
+      "last": "192.168.12.237"
+    }
+  ],
+  "domain": "www.nhom12.lab"
+}

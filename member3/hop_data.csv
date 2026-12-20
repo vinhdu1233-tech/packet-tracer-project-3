@@ -1,0 +1,8 @@
+scenario,segment,source_mac,destination_mac,source_ip,destination_ip,ttl,evidence
+A,Sales,,,,,,
+B,Sales (PC-S1 to R1),,,,,,
+B,IT (R1 to PC-IT1),,,,,,
+C,Sales (PC-S1 to R1),,,,,,
+C,Link R1-R2,,,,,,
+C,Link R2-R3,,,,,,
+C,Marketing (R3 to PC-M1),,,,,,
