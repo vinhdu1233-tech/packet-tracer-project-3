@@ -1,8 +1,8 @@
 scenario,segment,source_mac,destination_mac,source_ip,destination_ip,ttl,evidence
-A,Sales,,,,,,
-B,Sales (PC-S1 to R1),,,,,,
-B,IT (R1 to PC-IT1),,,,,,
-C,Sales (PC-S1 to R1),,,,,,
-C,Link R1-R2,,,,,,
-C,Link R2-R3,,,,,,
-C,Marketing (R3 to PC-M1),,,,,,
+A,Sales,000A.F36A.E51B,0090.0C1B.9B87,192.168.12.3,192.168.12.2,128,evidence/P3_A_arp_and_icmp_pdu.png
+B,Sales (PC-S1 to R1),000A.F36A.E51B,0030.A304.D101,192.168.12.3,192.168.12.194,128,evidence/P3_B_R1_In_vs_Out.png
+B,IT (R1 to PC-IT1),00E0.F9E3.46B9,0030.A379.3D06,192.168.12.3,192.168.12.194,127,evidence/P3_B_R1_In_vs_Out.png
+C,Sales (PC-S1 to R1),000A.F36A.E51B,0030.A304.D101,192.168.12.3,192.168.12.131,128,evidence/P3_C_4hops_pdu.png
+C,Link R1-R2,0030.A304.D102,0003.E432.2B01,192.168.12.3,192.168.12.131,127,evidence/P3_C_4hops_pdu.png
+C,Link R2-R3,0003.E432.2B02,0007.ECEC.E402,192.168.12.3,192.168.12.131,126,evidence/P3_C_4hops_pdu.png
+C,Marketing (R3 to PC-M1),0007.ECEC.E401,000C.CF69.96A4,192.168.12.3,192.168.12.131,125,evidence/P3_C_4hops_pdu.png
