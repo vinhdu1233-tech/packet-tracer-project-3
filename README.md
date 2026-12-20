@@ -8,19 +8,21 @@ Bài lab Mạng máy tính: 3 router Cisco 2811, 5 switch 2960, 6 PC, 2 server, 
 
 | Vai trò | Thành viên | Chữ số cuối MSSV | Phụ trách | Tỷ lệ đề xuất |
 |---|---|---|---|---:|
-| Leader | Leader | 7 | Part 1; Part 2 Req. 1–2; câu hỏi 1–3; tích hợp và nộp | 40% |
-| Member 2 | Member 2 | 0 | Part 2 Req. 3 và câu hỏi 4–5; dịch vụ DHCP/DNS/HTTP | 30% |
-| Member 3 | Member 3 | 5 | Toàn bộ Part 3, bảng hop, câu hỏi và kết luận theo evidence | 30% |
+| Leader | Leader | 7 | VLSM, topology thiết kế, code IOS, static routes, kiểm thử logic, nháp Q1–3 và review PR (**đã chuẩn bị xong**) | 40% |
+| Member 2 | Member 2 | 0 | Dựng Lab.pkt, áp dụng code leader, Part 2 Req. 3 (DHCP/DNS/HTTP), Q4–5, export running-config | 30% |
+| Member 3 | Member 3 | 5 | Kiểm thử static, screenshot Part 1/2 và Q1–3; Part 3, bảng hop, report/ZIP cuối | 30% |
 
-Tỷ lệ chỉ là đề xuất, nhóm xác nhận lại theo đóng góp thực tế; tổng 100%. Trang Web và trang đầu report phải giống nhau.
+Tỷ lệ 40/30/30 là đề xuất cũ và cần xác nhận lại theo phân công mới và đóng góp thực tế; tổng 100%. Trang Web và trang đầu report phải giống nhau.
 
-## Bắt đầu ngay
+## Bắt đầu ngay — bàn giao theo thứ tự
 
-1. Leader mở [hướng dẫn dựng Lab](docs/BUILD_LEADER.md), xem [VLSM đầy đủ](leader/VLSM.md) và [sơ đồ tham chiếu](leader/TOPOLOGY.md).
-2. Dựng đúng thiết bị/cáp/module, nhập lệnh `leader/R1_paste.txt`, `R2_paste.txt`, `R3_paste.txt`, đặt hostname switch, nhập IP từ `leader/endpoints.csv`. Chạy ping thực tế, điền bảng `leader/ping_static.csv`; chụp evidence.
-3. Lưu checkpoint `Lab.pkt` và gửi Member 2 sau khi ping pass. Member 2 làm theo [handoff DHCP/DNS/Web](member2/TASK.md), chạy kiểm thử, cập nhật nhãn PC theo IP DHCP, lưu bản hoàn chỉnh trong `Config/Lab.pkt`.
-4. Member 3 dùng **bản đã có DHCP** làm theo [handoff IP/MAC/TTL](member3/TASK.md), lưu ảnh và dữ liệu thật, không sửa cấu hình mạng chính.
-5. Leader tổng hợp [bản nháp report](docs/REPORT_DRAFT.md), export running-config từ 3 router, tạo PDF và ZIP đúng tên MSSV.
+1. **Leader (đã xong code):** [VLSM](leader/VLSM.md), [sơ đồ](leader/TOPOLOGY.md), 3 script router + 5 script switch, dữ liệu IP và kiểm thử logic đã có trên main. Không cần thao tác Packet Tracer.
+2. **Member 2:** dùng [hướng dẫn dựng baseline](docs/BUILD_LEADER.md), kéo thiết bị, nối 15 dây, nhập cấu hình có sẵn và IP static. Lưu bản checkpoint `Lab_static.pkt` rồi bàn giao Member 3 kiểm thử.
+3. **Member 3:** chạy ping static thật, kiểm tra bảng routing/interface, chụp evidence và thực nghiệm Q1–3 trên bản sao checkpoint. Trả kết quả OK/FAIL và lỗi cho Member 2. Chỉ chuyển sang DHCP sau khi baseline đạt.
+4. **Member 2:** tiếp tục trên bản chính, cấu hình DHCP/DNS/HTTP và Q4–5 theo [task của Member 2](member2/TASK.md). Cập nhật notes theo lease thực tế, kiểm thử dịch vụ, lưu Lab.pkt và export R1.txt–R3.txt.
+5. **Member 3:** nhận bản cuối đã có DHCP, làm [task IP/MAC/TTL](member3/TASK.md), chụp đủ evidence, tổng hợp [report](docs/REPORT_DRAFT.md) và đóng ZIP theo đề. Leader review kết quả nếu cần.
+
+> Repo public: chỉ push bản đã ẩn thông tin cá nhân. Lab.pkt có trang WEB chứa họ tên/MSSV thật, report thật và ZIP nộp thầy phải bàn giao riêng, không upload bản chưa ẩn lên repo.
 
 ## Kiểm thử thiết kế tự động
 
@@ -34,7 +36,7 @@ python -m unittest discover -s tests -v
 ## Quy trình Git
 
 - `main`: tài liệu chuẩn do leader quản lý.
-- Leader dựng và lưu bản baseline; tạo nhánh `feat/member2-services`, Member 2 hoàn thành và mở PR.
-- Sau khi merge Member 2, Member 3 tạo nhánh `feat/member3-ip-mac-analysis`; PR chỉ chứa evidence, kết quả và mục report Part 3.
+- Member 2 tạo nhánh `feat/member2-services` để dựng baseline và dịch vụ; Member 3 kiểm thử static trên bản sao checkpoint trước khi Member 2 tiếp tục DHCP. Member 2 hoàn thành và mở PR.
+- Sau khi merge Member 2, Member 3 tạo nhánh `feat/member3-ip-mac-analysis`; PR chứa evidence đã ẩn thông tin, kết quả static/Part 3 và report draft.
 - File .pkt là binary, không merge hai phiên bản bằng Git: bàn giao tuần tự và chỉ một người sửa tại mỗi thời điểm.
 - Xem [checklist nộp bài](docs/SUBMISSION_CHECKLIST.md).

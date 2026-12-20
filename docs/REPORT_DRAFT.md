@@ -8,7 +8,7 @@
 | MSSV3 | Member 3 | 30% |
 | | Tổng | 100% |
 
-**Bản nháp nội dung leader. Không phải report nộp cuối.** Phần kết quả Packet Tracer và screenshot cần bổ sung từ chạy thật.
+**Bản nháp nội dung leader. Không phải report nộp cuối.** Member 2 dựng/cấu hình Lab và dịch vụ; Member 3 kiểm thử static, bổ sung screenshot/evidence Part 1–2, thực hiện Part 3 và tổng hợp PDF. Chỉ sử dụng số liệu thu được từ chạy thật. Tỷ lệ đóng góp đề xuất cũ phải được nhóm xác nhận lại.
 
 ## Part 1. VLSM và Logical diagram
 Nhóm sử dụng 192.168.12.0/24 vì XX = 7 + 0 + 5 = 12. Công thức chọn host bits h nhỏ nhất sao cho 2^h − 2 ≥ số hosts. Sales 100 → 7 bits (126 usable); Marketing 50 → 6 bits (62); IT 25 → 5 bits (30); HR 12 → 4 bits (14); Server 5 → 3 bits (6); mỗi link 2 → 2 bits (2).
@@ -86,7 +86,7 @@ Mỗi router nối trực tiếp 3 subnet; các subnet còn lại được khai 
 
 **Evidence cần bổ sung:** 3 screenshot show ip route; bảng ping OK/FAIL thực tế (không điền trước), screenshot ping.
 
-## Part 2 Questions — Leader Q1–Q3
+## Part 2 Questions — Leader viết lý thuyết Q1–Q3, Member 3 thu evidence
 
 ### Q1. Số static routes và remote /30
 Mỗi router cần 4 static routes vì có 7 subnet, 3 subnet directly connected. R1 cần route 192.168.12.252/30 qua R2 (192.168.12.250), dù link không có PC: các địa chỉ interface R2 Fa0/1 và R3 Fa0/1 thuộc mạng đó. Thiếu route và không có default route, gói đến .254 không có next-hop tại R1. Khi có route, gói chuyển R2 rồi đến cổng R3.
