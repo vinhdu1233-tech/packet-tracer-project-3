@@ -1,0 +1,16 @@
+device,interface,subnet,ip,mask,mac,evidence
+R1,FastEthernet0/0,Sales,192.168.12.1,255.255.255.128,0030.A304.D101,evidence/P3_R1_R2_R3_macs.png
+R1,FastEthernet0/1,Link R1-R2,192.168.12.249,255.255.255.252,0030.A304.D102,evidence/P3_R1_R2_R3_macs.png
+R1,FastEthernet1/0,IT,192.168.12.193,255.255.255.224,00E0.F9E3.46B9,evidence/P3_R1_R2_R3_macs.png
+R2,FastEthernet0/0,Link R1-R2,192.168.12.250,255.255.255.252,0003.E432.2B01,evidence/P3_R1_R2_R3_macs.png
+R2,FastEthernet0/1,Link R2-R3,192.168.12.253,255.255.255.252,0003.E432.2B02,evidence/P3_R1_R2_R3_macs.png
+R2,FastEthernet1/0,Server,192.168.12.241,255.255.255.248,00E0.8F49.E7BD,evidence/P3_R1_R2_R3_macs.png
+R3,FastEthernet0/0,Marketing,192.168.12.129,255.255.255.192,0007.ECEC.E401,evidence/P3_R1_R2_R3_macs.png
+R3,FastEthernet0/1,Link R2-R3,192.168.12.254,255.255.255.252,0007.ECEC.E402,evidence/P3_R1_R2_R3_macs.png
+R3,FastEthernet1/0,HR,192.168.12.225,255.255.255.240,0060.7047.3938,evidence/P3_R1_R2_R3_macs.png
+PC-S1,FastEthernet0,Sales,192.168.12.3,255.255.255.128,000A.F36A.E51B,evidence/06_PC-S1_ipconfig.png
+PC-S2,FastEthernet0,Sales,192.168.12.2,255.255.255.128,0090.0C1B.9B87,evidence/06_PC-S2_ipconfig.png
+PC-IT1,FastEthernet0,IT,192.168.12.194,255.255.255.224,0030.A379.3D06,evidence/06_PC-IT1_ipconfig.png
+PC-M1,FastEthernet0,Marketing,192.168.12.131,255.255.255.192,000C.CF69.96A4,evidence/06_PC-M1_ipconfig.png
+PC-M2,FastEthernet0,Marketing,192.168.12.130,255.255.255.192,0001.630A.7CCD,evidence/06_PC-M2_ipconfig.png
+PC-HR1,FastEthernet0,HR,192.168.12.226,255.255.255.240,0001.645C.53CA,evidence/06_PC-HR1_ipconfig.png

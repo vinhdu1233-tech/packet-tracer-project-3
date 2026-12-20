@@ -1,43 +1,43 @@
 source,destination,destination_ip,actual_status,evidence,notes
-PC-S1,PC-S2,192.168.12.11,NOT RUN,,
-PC-S1,PC-IT1,192.168.12.202,NOT RUN,,
-PC-S1,PC-M1,192.168.12.138,NOT RUN,,
-PC-S1,PC-M2,192.168.12.139,NOT RUN,,
-PC-S1,PC-HR1,192.168.12.234,NOT RUN,,
-PC-S1,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-S1,WEB,192.168.12.243,NOT RUN,,
-PC-S2,PC-S1,192.168.12.10,NOT RUN,,
-PC-S2,PC-IT1,192.168.12.202,NOT RUN,,
-PC-S2,PC-M1,192.168.12.138,NOT RUN,,
-PC-S2,PC-M2,192.168.12.139,NOT RUN,,
-PC-S2,PC-HR1,192.168.12.234,NOT RUN,,
-PC-S2,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-S2,WEB,192.168.12.243,NOT RUN,,
-PC-IT1,PC-S1,192.168.12.10,NOT RUN,,
-PC-IT1,PC-S2,192.168.12.11,NOT RUN,,
-PC-IT1,PC-M1,192.168.12.138,NOT RUN,,
-PC-IT1,PC-M2,192.168.12.139,NOT RUN,,
-PC-IT1,PC-HR1,192.168.12.234,NOT RUN,,
-PC-IT1,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-IT1,WEB,192.168.12.243,NOT RUN,,
-PC-M1,PC-S1,192.168.12.10,NOT RUN,,
-PC-M1,PC-S2,192.168.12.11,NOT RUN,,
-PC-M1,PC-IT1,192.168.12.202,NOT RUN,,
-PC-M1,PC-M2,192.168.12.139,NOT RUN,,
-PC-M1,PC-HR1,192.168.12.234,NOT RUN,,
-PC-M1,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-M1,WEB,192.168.12.243,NOT RUN,,
-PC-M2,PC-S1,192.168.12.10,NOT RUN,,
-PC-M2,PC-S2,192.168.12.11,NOT RUN,,
-PC-M2,PC-IT1,192.168.12.202,NOT RUN,,
-PC-M2,PC-M1,192.168.12.138,NOT RUN,,
-PC-M2,PC-HR1,192.168.12.234,NOT RUN,,
-PC-M2,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-M2,WEB,192.168.12.243,NOT RUN,,
-PC-HR1,PC-S1,192.168.12.10,NOT RUN,,
-PC-HR1,PC-S2,192.168.12.11,NOT RUN,,
-PC-HR1,PC-IT1,192.168.12.202,NOT RUN,,
-PC-HR1,PC-M1,192.168.12.138,NOT RUN,,
-PC-HR1,PC-M2,192.168.12.139,NOT RUN,,
-PC-HR1,DHCP-DNS,192.168.12.242,NOT RUN,,
-PC-HR1,WEB,192.168.12.243,NOT RUN,,
+PC-S1,PC-S2,192.168.12.11,OK,evidence/P2_static_ping_PC-S1.png,"4/4, TTL=128"
+PC-S1,PC-IT1,192.168.12.202,OK,evidence/P2_static_ping_PC-S1.png,1st run 3/4 (ARP warmup); retry 4/4
+PC-S1,PC-M1,192.168.12.138,OK,evidence/P2_static_ping_PC-S1.png,1st run 1/4 (ARP warmup); retry 4/4
+PC-S1,PC-M2,192.168.12.139,OK,evidence/P2_static_ping_PC-S1.png,1st run 3/4 (ARP warmup); retry 4/4
+PC-S1,PC-HR1,192.168.12.234,OK,evidence/P2_static_ping_PC-S1.png,1st run 3/4 (ARP warmup); retry 4/4
+PC-S1,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-S1.png,1st run 3/4 (ARP warmup); retry 4/4
+PC-S1,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-S1.png,1st run 3/4 (ARP warmup); retry 4/4
+PC-S2,PC-S1,192.168.12.10,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=128"
+PC-S2,PC-IT1,192.168.12.202,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=127"
+PC-S2,PC-M1,192.168.12.138,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=125"
+PC-S2,PC-M2,192.168.12.139,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=125"
+PC-S2,PC-HR1,192.168.12.234,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=125"
+PC-S2,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=126"
+PC-S2,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-S2.png,"4/4, TTL=126"
+PC-IT1,PC-S1,192.168.12.10,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=127"
+PC-IT1,PC-S2,192.168.12.11,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=127"
+PC-IT1,PC-M1,192.168.12.138,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=125"
+PC-IT1,PC-M2,192.168.12.139,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=125"
+PC-IT1,PC-HR1,192.168.12.234,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=125"
+PC-IT1,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=126"
+PC-IT1,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-IT1.png,"4/4, TTL=126"
+PC-M1,PC-S1,192.168.12.10,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=125"
+PC-M1,PC-S2,192.168.12.11,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=125"
+PC-M1,PC-IT1,192.168.12.202,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=125"
+PC-M1,PC-M2,192.168.12.139,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=128"
+PC-M1,PC-HR1,192.168.12.234,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=127"
+PC-M1,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=126"
+PC-M1,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-M1.png,"4/4, TTL=126"
+PC-M2,PC-S1,192.168.12.10,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=125"
+PC-M2,PC-S2,192.168.12.11,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=125"
+PC-M2,PC-IT1,192.168.12.202,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=125"
+PC-M2,PC-M1,192.168.12.138,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=128"
+PC-M2,PC-HR1,192.168.12.234,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=127"
+PC-M2,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=126"
+PC-M2,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-M2.png,"4/4, TTL=126"
+PC-HR1,PC-S1,192.168.12.10,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=125"
+PC-HR1,PC-S2,192.168.12.11,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=125"
+PC-HR1,PC-IT1,192.168.12.202,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=125"
+PC-HR1,PC-M1,192.168.12.138,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=127"
+PC-HR1,PC-M2,192.168.12.139,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=127"
+PC-HR1,DHCP-DNS,192.168.12.242,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=126"
+PC-HR1,WEB,192.168.12.243,OK,evidence/P2_static_ping_PC-HR1.png,"4/4, TTL=126"
