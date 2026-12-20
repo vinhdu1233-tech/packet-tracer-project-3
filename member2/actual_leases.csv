@@ -1,7 +1,7 @@
 device,actual_ip,actual_mask,actual_gateway,actual_dns,evidence
-PC-S1,,,,,
-PC-S2,,,,,
-PC-IT1,,,,,
-PC-M1,,,,,
-PC-M2,,,,,
-PC-HR1,,,,,
+PC-S1,192.168.12.2,255.255.255.128,192.168.12.1,192.168.12.242,evidence/06_PC-S1_ipconfig.png
+PC-S2,192.168.12.3,255.255.255.128,192.168.12.1,192.168.12.242,evidence/06_PC-S2_ipconfig.png
+PC-IT1,192.168.12.194,255.255.255.224,192.168.12.193,192.168.12.242,evidence/06_PC-IT1_ipconfig.png
+PC-M1,192.168.12.130,255.255.255.192,192.168.12.129,192.168.12.242,evidence/06_PC-M1_ipconfig.png
+PC-M2,192.168.12.131,255.255.255.192,192.168.12.129,192.168.12.242,evidence/06_PC-M2_ipconfig.png
+PC-HR1,192.168.12.226,255.255.255.240,192.168.12.225,192.168.12.242,evidence/06_PC-HR1_ipconfig.png

@@ -1,0 +1,5 @@
+pc,lan,ipconfig_all,nslookup,http,evidence
+PC-S1,Sales,OK (192.168.12.2/25 GW .1 DNS .242),OK (www.nhom12.lab -> 192.168.12.243),OK (200 OK - Group 12 table 40/30/30),evidence/06_PC-S1_ipconfig.png; evidence/07_PC-S1_nslookup.png; evidence/08_PC-S1_web.png
+PC-IT1,IT,OK (192.168.12.194/27 GW .193 DNS .242),OK (www.nhom12.lab -> 192.168.12.243),OK (200 OK - Group 12 table 40/30/30),evidence/06_PC-IT1_ipconfig.png; evidence/07_PC-IT1_nslookup.png; evidence/08_PC-IT1_web.png
+PC-M1,Marketing,OK (192.168.12.130/26 GW .129 DNS .242),OK (www.nhom12.lab -> 192.168.12.243),OK (200 OK - Group 12 table 40/30/30),evidence/06_PC-M1_ipconfig.png; evidence/07_PC-M1_nslookup.png; evidence/08_PC-M1_web.png
+PC-HR1,HR,OK (192.168.12.226/28 GW .225 DNS .242),OK (www.nhom12.lab -> 192.168.12.243),OK (200 OK - Group 12 table 40/30/30),evidence/06_PC-HR1_ipconfig.png; evidence/07_PC-HR1_nslookup.png; evidence/08_PC-HR1_web.png
